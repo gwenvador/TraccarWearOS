@@ -253,6 +253,16 @@ private fun TrackerScreen(initialTracker: Tracker, activity: MainActivity) {
                     ) { Text("Apply") }
                 }
             }
+            val versionName = activity.packageManager.getPackageInfo(activity.packageName, 0).versionName
+            if (versionName != null) {
+                item {
+                    Text(
+                        "v$versionName",
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        style = MaterialTheme.typography.bodySmall,
+                    )
+                }
+            }
         }
     }
 }

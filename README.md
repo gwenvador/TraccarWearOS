@@ -26,14 +26,14 @@ the background tracking, offline queue and upload retries.
 
 ## Install
 
-Download `TraccarWearOS-1.1.apk` from the
+Download `TraccarWearOS-1.2.apk` from the
 [latest release](https://github.com/gwenvador/TraccarWearOS/releases/latest), then install it on
 the watch with wireless debugging (Settings > Developer options > Wireless debugging):
 
 ```sh
 adb pair <ip>:<pairing-port>        # once, with the pairing code shown on the watch
 adb connect <ip>:<port>
-adb install TraccarWearOS-1.1.apk
+adb install TraccarWearOS-1.2.apk
 ```
 
 Release APKs are signed with a different key than a locally built debug APK: if you installed a
